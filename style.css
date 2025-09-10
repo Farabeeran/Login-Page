@@ -1,0 +1,138 @@
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(90deg, #e6e6fa, #b3d1ff);
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    /* Login container */
+    .login-container {
+      background: #fff;
+      padding: 35px 30px;
+      border-radius: 10px;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+      width: 420px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 26px;
+      color: #9370db;
+      font-weight: bold;
+    }
+
+    /* Input group */
+    .input-group {
+      margin-bottom: 18px;
+    }
+
+    .input-group label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+    /* Input fields */
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 15px;
+      box-sizing: border-box;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+      border-color: #28a745;
+      outline: none;
+      box-shadow: 0 0 4px rgba(40, 167, 69, 0.5);
+    }
+
+    /* Error messages */
+    .error {
+      display: none;
+      font-size: 13px;
+      color: red;
+      margin-top: 4px;
+    }
+
+    /* Button */
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #28a745;
+      border: none;
+      border-radius: 6px;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    button:hover {
+      background: #218838;
+    }
+
+    /* Password wrapper */
+    .password-wrapper {
+      position: relative;
+      width: 100%;
+    }
+
+    .password-wrapper input[type="password"] {
+      padding-right: 40px;
+    }
+
+    /* Eye icon */
+    .toggle-eye {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      cursor: pointer;
+      font-size: 20px;
+      color: #666;
+    }
+
+    .toggle-eye:hover {
+      color: #28a745;
+    }
+
+    /* Password policy box */
+    .policy-box {
+      background: #fdfdfd;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      padding: 12px 15px;
+      margin-bottom: 15px;
+    }
+
+    .policy-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    .policy-item input[type="checkbox"] {
+      pointer-events: none;
+      accent-color: #28a745;
+    }
+
+    .policy-item.valid {
+      color: #28a745;
+    }
+
+    .policy-item.invalid {
+      color: #dc3545;
+    }
